@@ -5,11 +5,12 @@ Welcome to the portfolio wiki!
 - footer link hover effect
 - submit Button hover effect
 - add links to the icons and tabs
+- service Boxes Hover effect
 
 **Not Done** 
 - need to add photos of the project, link the GitHub
 
-- service Boxes Hover effect
+
 
 
 
