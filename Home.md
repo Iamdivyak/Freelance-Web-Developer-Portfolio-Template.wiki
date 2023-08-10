@@ -6,14 +6,9 @@ Welcome to the portfolio wiki!
 - submit Button hover effect
 - add links to the icons and tabs
 - service Boxes Hover effect
-
+- - need to add photos of the project, link the GitHub
 **Not Done** 
-- need to add photos of the project, link the GitHub
-
-
-
-
-
+- make re-usable component for the nav and footer section
 
 ### advance adding
 - Add animation using three.js
